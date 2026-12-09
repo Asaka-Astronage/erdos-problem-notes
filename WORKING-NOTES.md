@@ -30,3 +30,7 @@ Each entry links to its mathematical argument or computation. The notes record t
 - [Erdős #1066 と情報理論](1066/RESULT.md). 11点配置の重み付き独立比と2点追加の障害。既知の極限の区間を改善していない。
 
 上の補遺で格・ChatGPT 査読・独立検査・Lean の記載がない項目は、その段階を確認できていない。文献と仮定は各本文に示す。
+
+## ペア均衡デザインの有限検算
+
+- [Erdős #665　射影平面の連続する不可能位数と円錐曲線の切り詰め](665/finite/README.md)

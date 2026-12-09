@@ -5,3 +5,5 @@ Separate folders identify the question, hypotheses, and verification available f
 [Manuscripts and verification](WORKING-NOTES.md)
 
 [Working manuscripts, proofs, certificates, prior work and verification status](WORKING-NOTES.md)
+
+[Erdős–Larson (#665), finite checks](665/finite/README.md) — consecutive Bruck–Ryser exclusions and 914 conic restrictions.
